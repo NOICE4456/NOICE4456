@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Java+Backend+%26+AI+Application+Developer;Spring+Boot+%C2%B7+Spring+Cloud+%C2%B7+Vue+3;Full-stack+apps+with+LLMs" alt="Typing SVG" />
 
-**Ziye** · Java 后端与 AI 应用开发方向：把 Spring 微服务、Vue 全栈和大模型接入，做成能跑起来的完整项目。
+Java 后端与 AI 应用开发方向：把 Spring 微服务、Vue 全栈和大模型接入，做成能跑起来的完整项目。
 
 </div>
 
